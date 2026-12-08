@@ -21,4 +21,4 @@ and molecular graphs; the two streams are combined for medication prediction.
 
 ## Framework
 
-![ClinQMed framework](./framework.png)
+![ClinQMed framework](./framework.pdf)
